@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-04-16T08:26:39Z",
+    "created": "2026-11-10T02:44:07Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "freertos-plus-tcp-v26.06.00",
+  "name": "freertos-plus-tcp-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/3073f176-c70e-4c16-bf7f-b6ec51bfb745",
+  "documentNamespace": "https://nxp.com/spdx/920cf01d-3178-4a7c-ba79-a21758f4301a",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-3073f176-c70e-4c16-bf7f-b6ec51bfb745",
+      "SPDXID": "SPDXRef-package-920cf01d-3178-4a7c-ba79-a21758f4301a",
       "name": "freertos-plus-tcp",
-      "versionInfo": "v26.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(BSD-3-Clause)",
       "licenseDeclared": "(BSD-3-Clause)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/freertos-plus-tcp",
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-3073f176-c70e-4c16-bf7f-b6ec51bfb745"
+      "relatedSpdxElement": "SPDXRef-package-920cf01d-3178-4a7c-ba79-a21758f4301a"
     }
   ]
 }
